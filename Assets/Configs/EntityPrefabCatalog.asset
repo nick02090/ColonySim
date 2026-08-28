@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dba08f7badaadf4a8a5e35dde1279d7, type: 3}
+  m_Name: EntityPrefabCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Core.EntityPrefabs.EntityPrefabCatalogAsset
+  entitiesLabel: entityPrefab
+  generatedKeysPath: Assets/Scripts/Generated/PrefabKeys.g.cs
+  generatedKeysNamespace: Core.EntityPrefabs
+  entries:
+  - key: Worker
+    prefabGuid: c536e6c55c7beff4c8e4ca5b6cf90f57
+    group: Default Local Group
