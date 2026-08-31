@@ -16,6 +16,9 @@ MonoBehaviour:
   generatedKeysPath: Assets/Scripts/Generated/PrefabKeys.g.cs
   generatedKeysNamespace: Core.EntityPrefabs
   entries:
-  - key: Worker
-    prefabGuid: c536e6c55c7beff4c8e4ca5b6cf90f57
+  - key: Heavy
+    prefabGuid: c50fba21aa9e3014d84ae3f17c7106ff
+    group: Default Local Group
+  - key: Scout
+    prefabGuid: f80fec4dc5e239e4da283e63bbd4d0de
     group: Default Local Group

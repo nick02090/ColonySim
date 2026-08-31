@@ -9,6 +9,7 @@ namespace Core.EntityPrefabs
     /// <summary>Compile-time constants for every prefab in the entity prefab catalog. Values are Addressable addresses.</summary>
     public static class PrefabKeys
     {
-        public const string Worker = "Worker";
+        public const string Heavy = "Heavy";
+        public const string Scout = "Scout";
     }
 }

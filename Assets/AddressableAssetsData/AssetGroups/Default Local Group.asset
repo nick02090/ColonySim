@@ -15,13 +15,14 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 26707e4f80229ee49bc82541c98c72c0
   m_SerializeEntries:
-  - m_GUID: 00f30c751915ec241844d451eada0cd6
-    m_Address: Scene1
+  - m_GUID: c50fba21aa9e3014d84ae3f17c7106ff
+    m_Address: Heavy
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - entityPrefab
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: c536e6c55c7beff4c8e4ca5b6cf90f57
-    m_Address: Worker
+  - m_GUID: f80fec4dc5e239e4da283e63bbd4d0de
+    m_Address: Scout
     m_ReadOnly: 0
     m_SerializedLabels:
     - entityPrefab
